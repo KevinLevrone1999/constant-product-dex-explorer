@@ -1,0 +1,15 @@
+
+bin/
+obj/
+
+
+.idea/
+*.sln.DotSettings.user
+
+
+.vs/
+*.user
+*.suo
+
+.DS_Store
+Thumbs.db
